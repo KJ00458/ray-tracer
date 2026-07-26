@@ -1,0 +1,19 @@
+pub mod sphere;
+pub mod plane;
+pub mod cube;
+pub mod cylinder;
+
+use crate::ray::Ray;
+use crate::vec3::Vec3;
+
+pub struct HitRecord {
+    pub t: f64,
+    pub point: Vec3,
+    pub normal: Vec3,
+    pub color: [u8; 3],
+    pub reflective: bool,
+}
+
+pub trait Hittable {
+    fn hit(&self, ray: &Ray, t_min: f64, t_max: f64) -> Option<HitRecord>;
+}
