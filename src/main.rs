@@ -15,8 +15,8 @@ use vec3::Vec3;
 
 fn main() {
     let args: Vec<String> = env::args().collect();
-    let width: u32 = 800;
-    let height: u32 = 600;
+    let width: u32 = 200;
+    let height: u32 = 150;
 
     let reflections = args.contains(&"-r".to_string());
     let textures = args.contains(&"-t".to_string());

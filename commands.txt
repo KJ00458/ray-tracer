@@ -1,0 +1,7 @@
+cargo run --release -- --scene=1 > scene1.ppm
+cargo run --release -- --scene=2 > scene2.ppm
+cargo run --release -- --scene=3 > scene3.ppm
+cargo run --release -- --scene=4 > scene4.ppm
+git add scene1.ppm scene2.ppm scene3.ppm scene4.ppm
+git commit -m "Add 4 required PPM render outputs"
+git push
